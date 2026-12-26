@@ -13,6 +13,10 @@ I build financial software from an accountant's perspective, combining practical
 | **AutoTax** | Workflow automation for Israeli tax refund analysis and calculations. | [Product page](https://autotax.hagbi-gigi.com/download.html) · [Tutorials](https://www.youtube.com/@AutoTaxSoft/playlists) |
 | **Hagbi & Gigi** | Accounting and advisory firm website, online calculators and digital client experience. | [Website](https://hagbi-gigi.com/) |
 
+### AccuCount — product showcase
+
+![AccuCount portfolio design with demo data](assets/accucount-portfolio.jpg)
+
 ## Technology & expertise
 
 - **Engineering:** C#, .NET, Blazor, Python, React, TypeScript, SQL Server
