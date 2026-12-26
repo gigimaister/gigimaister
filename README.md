@@ -9,6 +9,7 @@ I build financial software from an accountant's perspective, combining practical
 | Project | Focus | |
 | --- | --- | --- |
 | **AccuCount** | Integrated internal accounting practice platform: CRM, bookkeeping, general ledger, document intake, financial reporting, fixed assets and office workflows. | Private · In-house use |
+| **AccuVouch** | Excel add-in for invoice vouching: ledger mapping, document extraction, transaction matching, evidence review and audit workpapers. | Private · Portfolio project |
 | **AccuTime** | Time and attendance management: digital clock-in/out, work sites, timesheets and reporting. | [Project page](https://hagbi-gigi.com/accutime/) |
 | **AutoTax** | Workflow automation for Israeli tax refund analysis and calculations. | [Product page](https://autotax.hagbi-gigi.com/download.html) · [Tutorials](https://www.youtube.com/@AutoTaxSoft/playlists) |
 | **Hagbi & Gigi** | Accounting and advisory firm website, online calculators and digital client experience. | [Website](https://hagbi-gigi.com/) |
@@ -16,6 +17,12 @@ I build financial software from an accountant's perspective, combining practical
 ### AccuCount — product showcase
 
 ![AccuCount portfolio design with demo data](assets/accucount-portfolio.jpg)
+
+### AccuVouch — audit automation
+
+<img src="assets/accuvouch-portfolio.jpg" alt="AccuVouch logo" width="520">
+
+An Excel-integrated workflow for testing invoices against accounting records, reviewing supporting evidence and generating traceable audit workpapers. Built with Office.js, React, TypeScript and .NET, with a local OCR implementation in development using Python and Tesseract.
 
 ## Technology & expertise
 
